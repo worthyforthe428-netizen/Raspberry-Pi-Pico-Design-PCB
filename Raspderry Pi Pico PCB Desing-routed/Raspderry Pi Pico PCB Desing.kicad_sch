@@ -500,6 +500,193 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x20"
 			(pin_names
 				(offset 1.016)
@@ -1553,6 +1740,289 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Crystal_GND24"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at 3.175 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Crystal_GND24"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Four pin crystal, GND on pins 2 and 4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+				(at 0 -12.7 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+				(at 0 -15.24 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "quartz ceramic resonator oscillator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Crystal*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -1.27) (xy -2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.143 2.54)
+					(end 1.143 -2.54)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 0 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -1.27) (xy 2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(hide yes)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5210,6 +5680,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VBUS"
 			(power global)
 			(pin_numbers
@@ -5349,591 +5934,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Crystal_GND24"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Y"
-				(at 3.175 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Crystal_GND24"
-				(at 3.175 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Four pin crystal, GND on pins 2 and 4"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
-				(at 0 -12.7 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
-				(at 0 -15.24 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "quartz ceramic resonator oscillator"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Crystal*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Crystal_GND24_0_1"
-				(polyline
-					(pts
-						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -2.032 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -1.27) (xy -2.032 1.27)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.143 2.54)
-					(end 1.143 -2.54)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.81) (xy 0 -3.556)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 -1.27) (xy 2.032 1.27)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Crystal_GND24_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 1.27)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 1.27)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 1.27)
-					(hide yes)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector_Generic:Conn_01x03"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x03"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x03_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:PWR_FLAG"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(rectangle
 		(start 17.78 20.955)
@@ -5947,6 +5947,20 @@
 		)
 		(uuid "662250b1-998c-413e-a26a-eaf6e10b5728")
 	)
+	(text "INPUT POWER"
+		(exclude_from_sim no)
+		(at 19.05 25.4 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.381)
+				(bold yes)
+				(color 0 28 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "048d647b-0ce8-4009-86ba-d86414d777d9")
+	)
 	(text "MCU Raspderry Pi Pico 2040"
 		(exclude_from_sim no)
 		(at 197.358 158.75 0)
@@ -5958,6 +5972,18 @@
 			)
 		)
 		(uuid "0f6c4aba-98e6-4942-9ddc-49d07399159e")
+	)
+	(text "flash memory\n"
+		(exclude_from_sim no)
+		(at 137.922 133.096 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.381)
+				(bold yes)
+			)
+		)
+		(uuid "8d150337-b563-4f69-ad07-b538c73156ef")
 	)
 	(junction
 		(at 130.81 31.75)
@@ -5976,6 +6002,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1fcdb572-a8cc-49d3-bbaf-ca907dc8277e")
+	)
+	(junction
+		(at 116.84 184.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21ae0b30-7eea-4a73-94ec-9be23b3433f7")
 	)
 	(junction
 		(at 27.94 63.5)
@@ -6050,6 +6082,12 @@
 		(uuid "4ab9750d-5d8f-4dcf-9434-55131b88a28c")
 	)
 	(junction
+		(at 127 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4c65812e-56a3-4909-b6dd-5054fcfa9bb2")
+	)
+	(junction
 		(at 269.24 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6084,6 +6122,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6c89a58a-1f16-4f9f-8bb4-949a1d6fdca9")
+	)
+	(junction
+		(at 147.32 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e886bdb-7e4f-4ac7-8cf1-208b32194c94")
 	)
 	(junction
 		(at 111.76 43.18)
@@ -6128,10 +6172,28 @@
 		(uuid "98f8f7ad-afe6-4ad3-9bc1-8189342d1b44")
 	)
 	(junction
+		(at 137.16 184.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9dc5b2f0-3c40-43de-a470-ecbb622c97fe")
+	)
+	(junction
 		(at 137.16 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a41db3d9-b93e-4473-9d0c-d0c646080933")
+	)
+	(junction
+		(at 137.16 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aae2cad3-c4b8-4bc0-8d5b-80397e4164a1")
+	)
+	(junction
+		(at 147.32 184.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae8e315c-d826-4098-a958-caa76f0eb01b")
 	)
 	(junction
 		(at 223.52 30.48)
@@ -6170,6 +6232,18 @@
 		(uuid "c780a143-8fec-4b2b-a505-73fbf588a331")
 	)
 	(junction
+		(at 116.84 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c95ef09d-82df-4f5c-911f-d18bdf2906d4")
+	)
+	(junction
+		(at 203.2 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0088232-a2b4-4b17-8435-57fb9d9800ad")
+	)
+	(junction
 		(at 68.58 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6192,6 +6266,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eb59dfda-fce0-4ce4-9686-d4d3bdaf3fad")
+	)
+	(junction
+		(at 127 184.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eea5dcb2-aa6f-467e-a285-180e59375144")
 	)
 	(junction
 		(at 93.98 34.29)
@@ -6222,6 +6302,16 @@
 			(type default)
 		)
 		(uuid "02d80b42-4a84-4631-bd3d-3bdeea588853")
+	)
+	(wire
+		(pts
+			(xy 127 171.45) (xy 127 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03451775-5907-4185-815f-39489f31d9af")
 	)
 	(wire
 		(pts
@@ -6302,6 +6392,16 @@
 			(type default)
 		)
 		(uuid "0a638cd2-a67b-45a8-b7a7-f968ce8d5960")
+	)
+	(wire
+		(pts
+			(xy 200.66 127) (xy 196.85 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a642b2a-29ee-4e32-b5e9-ae1bdf3e6482")
 	)
 	(wire
 		(pts
@@ -6485,6 +6585,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 181.61) (xy 137.16 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b917efa-76d9-4d71-b7c0-2423b941a236")
+	)
+	(wire
+		(pts
 			(xy 119.38 36.83) (xy 130.81 36.83)
 		)
 		(stroke
@@ -6492,6 +6602,16 @@
 			(type default)
 		)
 		(uuid "1c5285a5-8963-4e0b-ad69-248ad9bf239b")
+	)
+	(wire
+		(pts
+			(xy 116.84 184.15) (xy 127 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c811c8a-5718-409c-80e1-8c908d398292")
 	)
 	(wire
 		(pts
@@ -6565,6 +6685,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 160.02) (xy 35.56 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26209d32-4cfe-4451-8afa-ed4be32ebfb1")
+	)
+	(wire
+		(pts
 			(xy 260.35 147.32) (xy 260.35 148.59)
 		)
 		(stroke
@@ -6572,6 +6702,16 @@
 			(type default)
 		)
 		(uuid "273a1563-33d5-4c93-b6e6-735eec172dbd")
+	)
+	(wire
+		(pts
+			(xy 116.84 168.91) (xy 116.84 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2757a82b-64e6-478b-ad74-12b900a555f1")
 	)
 	(wire
 		(pts
@@ -6592,6 +6732,16 @@
 			(type default)
 		)
 		(uuid "29031c0e-8013-4e56-8d99-d3499106af55")
+	)
+	(wire
+		(pts
+			(xy 189.23 127) (xy 184.15 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29b8af7b-09e2-4b37-8d4a-1b9b0fcbf64c")
 	)
 	(wire
 		(pts
@@ -6632,6 +6782,16 @@
 			(type default)
 		)
 		(uuid "2ff67427-60ae-4fd2-944b-9959d4f8896b")
+	)
+	(wire
+		(pts
+			(xy 157.48 171.45) (xy 157.48 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33c6a9b3-0340-45f8-bd29-db7a5ed6cd03")
 	)
 	(wire
 		(pts
@@ -6715,6 +6875,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 36.83) (xy 203.2 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c90476d-93bd-4000-a3ed-2224df86b366")
+	)
+	(wire
+		(pts
 			(xy 184.15 125.73) (xy 184.15 127)
 		)
 		(stroke
@@ -6782,6 +6952,16 @@
 			(type default)
 		)
 		(uuid "427aa6b7-aec7-45b6-8eae-365562dcd2f7")
+	)
+	(wire
+		(pts
+			(xy 203.2 36.83) (xy 215.9 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42f3f590-2a4b-4cd8-a425-852f37214d31")
 	)
 	(wire
 		(pts
@@ -6875,7 +7055,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 96.52) (xy 156.21 96.52)
+			(xy 152.4 96.52) (xy 200.66 96.52)
 		)
 		(stroke
 			(width 0)
@@ -6995,16 +7175,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 96.52) (xy 200.66 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61041d03-7ecb-4945-8238-a9fc2103b4c8")
-	)
-	(wire
-		(pts
 			(xy 200.66 101.6) (xy 163.83 101.6)
 		)
 		(stroke
@@ -7065,6 +7235,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 184.15) (xy 157.48 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66cd78d9-dd1d-4120-96bd-5c5700358784")
+	)
+	(wire
+		(pts
 			(xy 35.56 53.34) (xy 50.8 53.34)
 		)
 		(stroke
@@ -7082,16 +7262,6 @@
 			(type default)
 		)
 		(uuid "6794ee1f-2a3c-47a0-a6b4-15ac5407f7ce")
-	)
-	(wire
-		(pts
-			(xy 168.91 88.9) (xy 182.88 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "696f2c95-8bac-4692-8d0e-3d1557c90142")
 	)
 	(wire
 		(pts
@@ -7195,6 +7365,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 86.36) (xy 182.88 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70e9cd9e-b1a1-471d-9727-ffe792231e55")
+	)
+	(wire
+		(pts
 			(xy 166.37 77.47) (xy 168.91 77.47)
 		)
 		(stroke
@@ -7212,6 +7392,16 @@
 			(type default)
 		)
 		(uuid "72cba3f7-01e7-493a-8e38-fb62c2918d0b")
+	)
+	(wire
+		(pts
+			(xy 116.84 184.15) (xy 116.84 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73e3154b-319c-40a2-a884-836a57e2d95d")
 	)
 	(wire
 		(pts
@@ -7272,6 +7462,16 @@
 			(type default)
 		)
 		(uuid "75b68afc-1ced-4714-8b9c-b213fb1dd984")
+	)
+	(wire
+		(pts
+			(xy 147.32 181.61) (xy 147.32 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76843330-88f7-414d-9561-0b703685d50c")
 	)
 	(wire
 		(pts
@@ -7355,6 +7555,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 171.45) (xy 157.48 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d5fb067-d000-41be-8ef7-e8fb103f3cac")
+	)
+	(wire
+		(pts
 			(xy 251.46 121.92) (xy 265.43 121.92)
 		)
 		(stroke
@@ -7435,6 +7645,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 171.45) (xy 116.84 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "852b1cd8-2cb4-4618-af29-85c2b01c78c0")
+	)
+	(wire
+		(pts
 			(xy 93.98 125.73) (xy 99.06 125.73)
 		)
 		(stroke
@@ -7465,6 +7685,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 69.85) (xy 80.01 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85f093bb-60a0-45c3-9502-c11537de86c5")
+	)
+	(wire
+		(pts
 			(xy 107.95 120.65) (xy 107.95 133.35)
 		)
 		(stroke
@@ -7475,6 +7705,16 @@
 	)
 	(wire
 		(pts
+			(xy 17.78 162.56) (xy 35.56 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dffe034-b15a-46f1-9930-253dd55f24b3")
+	)
+	(wire
+		(pts
 			(xy 111.76 43.18) (xy 111.76 44.45)
 		)
 		(stroke
@@ -7482,6 +7722,16 @@
 			(type default)
 		)
 		(uuid "8ed23974-3738-45a5-9b35-a5bf642795d5")
+	)
+	(wire
+		(pts
+			(xy 127 181.61) (xy 127 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f2f1c2d-ca74-45e3-8dd8-70cd0057c03a")
 	)
 	(wire
 		(pts
@@ -7625,6 +7875,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 171.45) (xy 137.16 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6727bb7-6aef-4877-a9ff-3d6fb42a68b2")
+	)
+	(wire
+		(pts
 			(xy 93.98 138.43) (xy 111.76 138.43)
 		)
 		(stroke
@@ -7645,6 +7905,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 184.15) (xy 137.16 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad121c46-4ecb-48c2-80e9-66591121681a")
+	)
+	(wire
+		(pts
 			(xy 148.59 31.75) (xy 148.59 30.48)
 		)
 		(stroke
@@ -7662,6 +7932,16 @@
 			(type default)
 		)
 		(uuid "aec028d4-fd21-4a92-92f2-12f73ab22559")
+	)
+	(wire
+		(pts
+			(xy 137.16 184.15) (xy 147.32 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0494f56-2163-4b58-8067-428257686aac")
 	)
 	(wire
 		(pts
@@ -7815,6 +8095,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 147.32) (xy 226.06 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c074be72-3556-419f-9059-ecd4ec72b187")
+	)
+	(wire
+		(pts
 			(xy 93.98 128.27) (xy 102.87 128.27)
 		)
 		(stroke
@@ -7872,6 +8162,16 @@
 			(type default)
 		)
 		(uuid "c3adb7f7-4d57-4122-880f-e6bdef018059")
+	)
+	(wire
+		(pts
+			(xy 161.29 88.9) (xy 182.88 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c60ee6c4-080b-4259-94f0-d44271d430d7")
 	)
 	(wire
 		(pts
@@ -7972,6 +8272,16 @@
 			(type default)
 		)
 		(uuid "cab5c153-2e7b-4a85-b5bf-09a50aa920b2")
+	)
+	(wire
+		(pts
+			(xy 116.84 171.45) (xy 127 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb774a3d-214a-4b05-9274-d9cee09f41e7")
 	)
 	(wire
 		(pts
@@ -8092,6 +8402,16 @@
 			(type default)
 		)
 		(uuid "d66d86a2-06a5-435c-be70-cd25dc0972e5")
+	)
+	(wire
+		(pts
+			(xy 137.16 171.45) (xy 147.32 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6f27ca7-68eb-41ea-a85f-03497e2b2da7")
 	)
 	(wire
 		(pts
@@ -8225,6 +8545,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 171.45) (xy 137.16 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1904eb3-f39c-4807-b06b-8079a9bdeb5d")
+	)
+	(wire
+		(pts
 			(xy 180.34 36.83) (xy 184.15 36.83)
 		)
 		(stroke
@@ -8285,16 +8615,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 86.36) (xy 182.88 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb61a8d0-9367-4180-940b-460725897a27")
-	)
-	(wire
-		(pts
 			(xy 111.76 41.91) (xy 111.76 43.18)
 		)
 		(stroke
@@ -8325,6 +8645,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 165.1) (xy 35.56 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed65c63f-ec76-4c92-844e-49b2ea27ab2f")
+	)
+	(wire
+		(pts
 			(xy 140.97 96.52) (xy 143.51 96.52)
 		)
 		(stroke
@@ -8332,6 +8662,26 @@
 			(type default)
 		)
 		(uuid "ed6c6396-a5bb-4ff4-81ce-d629250aa654")
+	)
+	(wire
+		(pts
+			(xy 147.32 171.45) (xy 147.32 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed6d3a40-0b29-4c37-8e9c-01610f9010f2")
+	)
+	(wire
+		(pts
+			(xy 157.48 181.61) (xy 157.48 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f04298a1-9e0a-4290-b966-160085f448ed")
 	)
 	(wire
 		(pts
@@ -8402,6 +8752,16 @@
 			(type default)
 		)
 		(uuid "f3990cff-d679-4ed6-abb7-f3dbac11ce30")
+	)
+	(wire
+		(pts
+			(xy 116.84 181.61) (xy 116.84 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f63bd1d4-0601-4f88-89a3-3c1f3e22f140")
 	)
 	(wire
 		(pts
@@ -8513,19 +8873,705 @@
 		)
 		(uuid "ff9d6937-ff00-4f71-ab7a-aed3ef31255d")
 	)
-	(text "INPUT POWER"
-		(exclude_from_sim no)
-		(at 19.05 25.4 0)
+	(label "GPIO19"
+		(at 111.76 163.83 180)
 		(effects
 			(font
-				(size 1.905 1.905)
-				(thickness 0.381)
-				(bold yes)
-				(color 0 28 255 1)
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "00d7e950-33b1-46e0-a726-58f6520a9a08")
+	)
+	(label "GPIO24"
+		(at 265.43 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "01fac37d-0415-4bfb-93c9-f3de97e25311")
+	)
+	(label "GPIO1"
+		(at 58.42 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "048d647b-0ce8-4009-86ba-d86414d777d9")
+		(uuid "02496e7a-fc3b-4d13-87b4-80ba50c60a5e")
+	)
+	(label "GPIO22"
+		(at 111.76 153.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "073fd63a-29c2-4fa7-ac9d-fdd4c317a2cc")
+	)
+	(label "GPIO26_ADC0"
+		(at 111.76 143.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0d9eb57d-cd36-43b5-9906-2c542dc9aba0")
+	)
+	(label "GPIO3"
+		(at 58.42 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "11bb9bb7-a3b0-4fff-ae3f-c57240cfccc1")
+	)
+	(label "USB_MCU_D+"
+		(at 161.29 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15873530-850b-4bef-ac76-7d2068c9e83d")
+	)
+	(label "GPIO4"
+		(at 58.42 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1670b51f-9e5a-4335-a1aa-f4d05cf0cd0e")
+	)
+	(label "GPIO22"
+		(at 265.43 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "18a19fdc-3fbc-4424-84a2-59b124948a61")
+	)
+	(label "SWDIO"
+		(at 22.86 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "213d0062-61d8-4a75-918c-7b1c38ec1fe8")
+	)
+	(label "GPIO0"
+		(at 265.43 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "24a7da66-a5be-42eb-b9c8-c3971b3a7c2b")
+	)
+	(label "GPIO1"
+		(at 265.43 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "26013ff9-c727-4fab-9f4e-23cf2d6a2935")
+	)
+	(label "GPIO18"
+		(at 111.76 166.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "281a4ad5-7b9d-4e2a-a6df-178adb828987")
+	)
+	(label "GPIO7"
+		(at 58.42 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "299f7b95-0093-48c9-97b7-65c75ba588d4")
+	)
+	(label "GPIO26_ADC0"
+		(at 265.43 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2a0e6e4a-632c-4e19-84a6-51aecd2e9495")
+	)
+	(label "GPIO8"
+		(at 265.43 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2cb151e6-98a2-47a8-a5d8-01cfa5d2817d")
+	)
+	(label "GPIO11"
+		(at 265.43 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2f75dddb-9f05-4c17-aa21-b38c3436810d")
+	)
+	(label "GPIO3"
+		(at 265.43 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "352585a6-d720-4480-9996-f012305a478d")
+	)
+	(label "GPIO24"
+		(at 82.55 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "35e15b1b-5756-436c-9574-6a81123b2e0e")
+	)
+	(label "GPIO21"
+		(at 265.43 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "36b38837-1040-4081-b94e-e53e6b330ead")
+	)
+	(label "GPIO14"
+		(at 58.42 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "37d5edee-6568-4e2f-b6f1-e7817152c87b")
+	)
+	(label "SWDIO"
+		(at 191.77 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3cb45262-f3e3-42cd-8cd4-6da82b0d9a84")
+	)
+	(label "GPIO28_ADC2"
+		(at 111.76 138.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "416458e5-a73c-4f35-be41-20ce79e5e0cb")
+	)
+	(label "GPIO21"
+		(at 111.76 158.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4227f19f-094b-4489-bae8-a9ee04e63d6d")
+	)
+	(label "GPIO23"
+		(at 265.43 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "499dcebc-9033-4317-a257-109ecdb5f7ab")
+	)
+	(label "GPIO23"
+		(at 111.76 151.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "50bd5695-774b-463a-a3d1-59f0e94f7893")
+	)
+	(label "GPIO0"
+		(at 58.42 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "51c667d8-68c8-4ee0-a6cf-a937a63124f4")
+	)
+	(label "GPIO10"
+		(at 58.42 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "538192f2-e2de-45b2-b3a6-a5331c5c4581")
+	)
+	(label "GPIO25"
+		(at 265.43 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "59f51e87-e152-4794-b474-d76e0263bf58")
+	)
+	(label "RUN"
+		(at 194.31 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a4d3658-823a-4ff6-982b-91fe2333fa24")
+	)
+	(label "USB_D-"
+		(at 36.83 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ded9a4b-3bf9-4809-b3bb-8bd6bb158f09")
+	)
+	(label "GPIO16"
+		(at 111.76 173.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "62fb18e5-08d8-44a8-9aa7-77876cef36de")
+	)
+	(label "GPIO17"
+		(at 111.76 171.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "64d0ba45-49fe-4978-ab54-5ad151cdbf1f")
+	)
+	(label "GPIO5"
+		(at 265.43 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6b4433af-07bf-45c2-bac8-04df1b077b5b")
+	)
+	(label "GPIO28_ADC2"
+		(at 265.43 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6b67adab-db47-4f0c-b92d-a0a9f072a0df")
+	)
+	(label "GPIO6"
+		(at 265.43 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7353a8dc-8328-4f47-bfb4-34fea562918d")
+	)
+	(label "GPIO14"
+		(at 265.43 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7734a639-d957-4411-a1b7-a9040e823690")
+	)
+	(label "USB_MCU_D-"
+		(at 161.29 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7854a8ef-df77-4487-9e67-ee2e00d175a0")
+	)
+	(label "GPIO2"
+		(at 58.42 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a95e062-8eb1-420f-a87b-429bee9def88")
+	)
+	(label "GPIO25"
+		(at 39.37 96.52 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8272e1ad-0475-4938-bd9a-ffc3546d92fd")
+	)
+	(label "GPIO11"
+		(at 58.42 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "879f42d8-989e-4007-9a23-ec1f3dde5dcf")
+	)
+	(label "GPIO5"
+		(at 58.42 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a8b5b96-23d8-41a1-aec7-d0571c72eb80")
+	)
+	(label "USB_MCU_D-"
+		(at 54.61 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8b96e37c-ec5d-4049-8cf1-73490c200086")
+	)
+	(label "GPIO13"
+		(at 58.42 166.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d65505e-6f02-400a-8255-5cedf6e99798")
+	)
+	(label "GPIO15"
+		(at 58.42 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8fca10ef-a0f3-4261-ba7b-01f84de4e75c")
+	)
+	(label "GPIO12"
+		(at 58.42 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9753994b-93cf-4a1a-baf2-f42c64636cdd")
+	)
+	(label "GPIO6"
+		(at 58.42 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "97acdf16-06b6-449b-a339-c11687981919")
+	)
+	(label "GPIO13"
+		(at 265.43 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9ef5c5e2-c252-49af-b80a-a87a54f212f7")
+	)
+	(label "GPIO9"
+		(at 265.43 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a25c1f0d-dbc2-47e5-bfd7-a91ce2dbf849")
+	)
+	(label "USB_MCU_D+"
+		(at 54.61 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a5988f93-bb8b-49fa-aaea-d3dfd343551d")
+	)
+	(label "GPIO27_ADC1"
+		(at 265.43 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a65623d0-5d56-4d26-8856-4b0ba494ef5f")
+	)
+	(label "GPIO27_ADC1"
+		(at 111.76 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b0e223aa-7d46-430a-8647-1cfd55d92ba3")
+	)
+	(label "GPIO10"
+		(at 265.43 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b15753f2-0cbe-4b26-b3e9-865098663462")
+	)
+	(label "GPIO8"
+		(at 58.42 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5b3ed8f-181e-40c6-9ec6-769410577490")
+	)
+	(label "GPIO4"
+		(at 265.43 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c061ff88-f451-40ce-b4bf-83de76113a0e")
+	)
+	(label "GPIO12"
+		(at 265.43 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c3c23351-35c6-47fa-be6f-416c0b746e3b")
+	)
+	(label "GPIO20"
+		(at 111.76 161.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c7647b13-091a-4df4-8053-8087b9da917d")
+	)
+	(label "GPIO2"
+		(at 265.43 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c8dea654-2a30-4092-9b1c-222286cbcaf7")
+	)
+	(label "SWCLK"
+		(at 191.77 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb0062fe-8fe7-497d-b9b5-1def0e4dfe7c")
+	)
+	(label "GPIO9"
+		(at 58.42 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbf3870e-e1f5-4770-95e4-db0fb96d5772")
+	)
+	(label "GPIO16"
+		(at 265.43 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ce9839c3-baf1-4836-9a69-ce90c50e4e99")
+	)
+	(label "GPIO18"
+		(at 265.43 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d3a2a5e5-2acc-4b6a-a259-43173052032a")
+	)
+	(label "GPIO20"
+		(at 265.43 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d6753bc2-327f-4e2f-8718-f6caee564b05")
+	)
+	(label "GPIO7"
+		(at 265.43 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d6ccd85d-9f34-4bd0-a3e4-7e7f4327203e")
+	)
+	(label "RUN"
+		(at 111.76 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e353fe17-a35e-46a7-87ed-96e0b813503b")
+	)
+	(label "SWCLK"
+		(at 22.86 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3911940-fc32-4bbf-a81e-9c635ecd33a7")
+	)
+	(label "USB_D+"
+		(at 36.83 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eaaf07b2-ec43-4f35-871b-986dddee61c8")
+	)
+	(label "GPIO19"
+		(at 265.43 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ec535a5d-57db-482d-8f66-d58c681f4fa2")
+	)
+	(label "GPIO15"
+		(at 265.43 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ec99f1f9-2b21-487a-b887-675d8a584595")
+	)
+	(label "GPIO17"
+		(at 265.43 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eddbb5c4-cbf5-4274-a2b3-6498243cd6b3")
 	)
 	(symbol
 		(lib_id "Transistor_FET:DMG1012T")
@@ -8684,6 +9730,84 @@
 			(project "Raspderry Pi Pico PCB Desing"
 				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
 					(reference "#PWR32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 17.78 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0177f18a-504a-4dac-b245-b5bae05ffa08")
+		(property "Reference" "#PWR01"
+			(at 17.78 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 17.78 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 17.78 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 17.78 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "149db175-5e87-4243-8fcc-c32bdc3006e9")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -9566,6 +10690,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 29.21 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1bd91e54-66af-4403-8c1d-38b0f29eeffb")
+		(property "Reference" "#PWR05"
+			(at 29.21 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 29.21 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 29.21 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b4f4f3b-0911-4017-9fe2-92949e387b45")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 184.15 74.93 0)
 		(unit 1)
@@ -9982,6 +11184,161 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 40.64 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ddcd580-2f81-4bb8-ac8f-eb8ffb0b8585")
+		(property "Reference" "#PWR07"
+			(at 40.64 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 40.132 181.356 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 40.64 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a1c68c1e-e515-4398-8343-6f89361af0a2")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 80.01 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e2c00ed-0101-4f23-938e-86e4c13ef712")
+		(property "Reference" "#PWR11"
+			(at 80.01 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 80.01 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a801dfa-4ab7-41de-92e0-719edc8df614")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "#PWR11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 111.76 46.99 0)
 		(unit 1)
@@ -10329,6 +11686,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 137.16 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2fffea1c-6e52-4a1d-985b-27e2c0acfd7a")
+		(property "Reference" "C8"
+			(at 140.97 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 140.97 179.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 138.1252 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 137.16 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ba16425-d45f-4de9-983a-12c4e16a4e5d")
+		)
+		(pin "2"
+			(uuid "bf3d4f1e-8b05-43f6-97c7-1eeff129cf5e")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 151.13 135.89 0)
 		(unit 1)
@@ -10480,6 +11919,83 @@
 			(project "Raspderry Pi Pico PCB Desing"
 				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
 					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 203.2 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "38ca5f76-d653-4237-b83d-e016d1d3e1d3")
+		(property "Reference" "#FLG03"
+			(at 203.2 34.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 203.2 32.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d709967f-3925-49ad-976a-299589254a15")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -10815,6 +12331,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 168.91 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f3d1d5f-bfeb-4520-b270-5fee68e927af")
+		(property "Reference" "C12"
+			(at 172.72 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 172.72 179.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 169.8752 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 168.91 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2621ebc-c454-4694-9caa-0c81504c5ccf")
+		)
+		(pin "2"
+			(uuid "92b8a95e-c043-49f5-b967-e2e85d463910")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 97.79 177.8 0)
 		(unit 1)
@@ -11048,6 +12646,160 @@
 			(project "Raspderry Pi Pico PCB Desing"
 				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
 					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 116.84 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "449352a1-a056-4660-a6cf-97d80b895842")
+		(property "Reference" "#PWR18"
+			(at 116.84 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 116.332 164.846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 116.84 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a8e011f-8dc3-461a-b357-a5e8c2660abe")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "#PWR18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 40.64 185.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "495fd52f-1843-48ea-9caf-8c2310def31c")
+		(property "Reference" "#FLG02"
+			(at 40.64 187.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 40.64 189.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76342473-ad12-40a1-b41b-bc58d2b592f6")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -11472,6 +13224,84 @@
 			(project "Raspderry Pi Pico PCB Desing"
 				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 226.06 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5e98b360-0469-43ce-b77b-3bbeb5aac0ec")
+		(property "Reference" "#PWR39"
+			(at 226.06 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 226.06 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 226.06 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eef90cda-47b2-47ad-809e-4657e6483a56")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "#PWR39")
 					(unit 1)
 				)
 			)
@@ -12169,6 +13999,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 147.32 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7b2f3cec-86de-473e-918a-613146140689")
+		(property "Reference" "C9"
+			(at 151.13 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 151.13 179.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 148.2852 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 147.32 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9424e5f-d708-4d31-9dde-22953353d984")
+		)
+		(pin "2"
+			(uuid "8174f72c-db9a-4136-9607-12987cdaf3aa")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 120.65 106.68 0)
 		(unit 1)
@@ -12318,6 +14230,88 @@
 			(project "Raspderry Pi Pico PCB Desing"
 				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
 					(reference "#PWR12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 116.84 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7ef8cab4-1fba-4680-8f6c-74efd996738a")
+		(property "Reference" "C3"
+			(at 120.65 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 120.65 179.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 117.8052 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 116.84 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f72695c-9cca-4756-a38b-2dbf49df6fe2")
+		)
+		(pin "2"
+			(uuid "77d278f6-2062-43a5-8fb9-864b37c51ea6")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -12643,6 +14637,88 @@
 			(project "Raspderry Pi Pico PCB Desing"
 				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 157.48 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d2cf93a-fd34-43a4-a168-3a0d152ad7ad")
+		(property "Reference" "C11"
+			(at 161.29 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 161.29 179.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 158.4452 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 157.48 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "810563be-07ae-47c3-a2b2-49f55950ef02")
+		)
+		(pin "2"
+			(uuid "0d9afe31-9b53-4be2-99d6-3cd298379297")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -13100,6 +15176,170 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 127 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9bb07d51-bf39-416e-8299-3a7e601fa31d")
+		(property "Reference" "C5"
+			(at 130.81 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 130.81 179.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 127.9652 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 127 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64800635-7bf7-4852-be3b-674c5a44ddb8")
+		)
+		(pin "2"
+			(uuid "178db75d-fd73-46b0-a8ca-ab8d9b1e4ddf")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 40.64 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d8ce129-c6b8-4f27-b879-4adec5a91968")
+		(property "Reference" "J4"
+			(at 40.64 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SWD"
+			(at 40.64 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Pico_Castellated:Pico_Castellated_SWD_1x03_P2.54mm"
+			(at 40.64 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4e09d46c-f18c-4423-b221-7d63ee2fd1c1")
+		)
+		(pin "2"
+			(uuid "6598fd07-09de-4828-9150-c727f7bc0b62")
+		)
+		(pin "3"
+			(uuid "b0145711-a07a-4773-a4ab-b334742c4fbc")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 184.15 135.89 0)
 		(unit 1)
 		(body_style 1)
@@ -13255,6 +15495,84 @@
 			(project "Raspderry Pi Pico PCB Desing"
 				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
 					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 168.91 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a5dce119-8d44-4f40-b29a-8939a58cbe18")
+		(property "Reference" "#PWR28"
+			(at 168.91 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+1.1V"
+			(at 168.91 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 168.91 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1041473-adc0-49cf-8be8-49ad631d9b1d")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "#PWR28")
 					(unit 1)
 				)
 			)
@@ -13915,6 +16233,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 168.91 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b7af2961-5bad-46ff-a4a9-4394c7ad966e")
+		(property "Reference" "#PWR29"
+			(at 168.91 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 168.91 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89dbc196-8721-4745-8633-94761c5e5372")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "#PWR29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 247.65 31.75 0)
 		(unit 1)
 		(body_style 1)
@@ -13986,6 +16382,83 @@
 			(project "Raspderry Pi Pico PCB Desing"
 				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
 					(reference "#PWR41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 29.21 185.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ba460ed8-73b0-4700-9ce2-88ba46e8cb28")
+		(property "Reference" "#FLG01"
+			(at 29.21 187.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 29.21 189.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 29.21 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94350488-4317-4efa-ad29-97961489f125")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -14064,6 +16537,84 @@
 			(project "Raspderry Pi Pico PCB Desing"
 				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
 					(reference "#PWR34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 116.84 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf4a5c1f-6bf1-408a-8369-84ccb5815645")
+		(property "Reference" "#PWR19"
+			(at 116.84 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 116.84 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 116.84 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f181ed6-c333-4fe6-9ef5-3585102a0171")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "#PWR19")
 					(unit 1)
 				)
 			)
@@ -14857,6 +17408,86 @@
 			(project "Raspderry Pi Pico PCB Desing"
 				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 193.04 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df5dd565-ec51-408b-9705-dd6fb1cc482f")
+		(property "Reference" "R14"
+			(at 193.04 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 193.04 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 193.04 128.778 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 193.04 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2bb74938-5ecf-435f-a35e-4779ba9508b7")
+		)
+		(pin "2"
+			(uuid "29263914-17ba-49ba-ae0c-0a41a24c9dc6")
+		)
+		(instances
+			(project "Raspderry Pi Pico PCB Desing"
+				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -15971,2655 +18602,6 @@
 			(project "Raspderry Pi Pico PCB Desing"
 				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
 					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "GPIO0"
-		(at 58.42 125.73 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "51c667d8-68c8-4ee0-a6cf-a937a63124f4")
-	)
-	(label "GPIO1"
-		(at 58.42 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "02496e7a-fc3b-4d13-87b4-80ba50c60a5e")
-	)
-	(label "GPIO2"
-		(at 58.42 133.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7a95e062-8eb1-420f-a87b-429bee9def88")
-	)
-	(label "GPIO3"
-		(at 58.42 135.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "11bb9bb7-a3b0-4fff-ae3f-c57240cfccc1")
-	)
-	(label "GPIO4"
-		(at 58.42 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1670b51f-9e5a-4335-a1aa-f4d05cf0cd0e")
-	)
-	(label "GPIO5"
-		(at 58.42 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8a8b5b96-23d8-41a1-aec7-d0571c72eb80")
-	)
-	(label "GPIO6"
-		(at 58.42 146.05 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "97acdf16-06b6-449b-a339-c11687981919")
-	)
-	(label "GPIO7"
-		(at 58.42 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "299f7b95-0093-48c9-97b7-65c75ba588d4")
-	)
-	(label "GPIO8"
-		(at 58.42 151.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b5b3ed8f-181e-40c6-9ec6-769410577490")
-	)
-	(label "GPIO9"
-		(at 58.42 153.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cbf3870e-e1f5-4770-95e4-db0fb96d5772")
-	)
-	(label "GPIO10"
-		(at 58.42 158.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "538192f2-e2de-45b2-b3a6-a5331c5c4581")
-	)
-	(label "GPIO11"
-		(at 58.42 161.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "879f42d8-989e-4007-9a23-ec1f3dde5dcf")
-	)
-	(label "GPIO12"
-		(at 58.42 163.83 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9753994b-93cf-4a1a-baf2-f42c64636cdd")
-	)
-	(label "GPIO13"
-		(at 58.42 166.37 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8d65505e-6f02-400a-8255-5cedf6e99798")
-	)
-	(label "GPIO14"
-		(at 58.42 171.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "37d5edee-6568-4e2f-b6f1-e7817152c87b")
-	)
-	(label "GPIO15"
-		(at 58.42 173.99 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8fca10ef-a0f3-4261-ba7b-01f84de4e75c")
-	)
-	(label "GPIO28_ADC2"
-		(at 111.76 138.43 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "416458e5-a73c-4f35-be41-20ce79e5e0cb")
-	)
-	(label "GPIO27_ADC1"
-		(at 111.76 140.97 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b0e223aa-7d46-430a-8647-1cfd55d92ba3")
-	)
-	(label "GPIO26_ADC0"
-		(at 111.76 143.51 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0d9eb57d-cd36-43b5-9906-2c542dc9aba0")
-	)
-	(label "RUN"
-		(at 111.76 148.59 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e353fe17-a35e-46a7-87ed-96e0b813503b")
-	)
-	(label "GPIO23"
-		(at 111.76 151.13 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "50bd5695-774b-463a-a3d1-59f0e94f7893")
-	)
-	(label "GPIO22"
-		(at 111.76 153.67 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "073fd63a-29c2-4fa7-ac9d-fdd4c317a2cc")
-	)
-	(label "GPIO21"
-		(at 111.76 158.75 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4227f19f-094b-4489-bae8-a9ee04e63d6d")
-	)
-	(label "GPIO20"
-		(at 111.76 161.29 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c7647b13-091a-4df4-8053-8087b9da917d")
-	)
-	(label "GPIO19"
-		(at 111.76 163.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "00d7e950-33b1-46e0-a726-58f6520a9a08")
-	)
-	(label "GPIO18"
-		(at 111.76 166.37 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "281a4ad5-7b9d-4e2a-a6df-178adb828987")
-	)
-	(label "GPIO17"
-		(at 111.76 171.45 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "64d0ba45-49fe-4978-ab54-5ad151cdbf1f")
-	)
-	(label "GPIO16"
-		(at 111.76 173.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "62fb18e5-08d8-44a8-9aa7-77876cef36de")
-	)
-	(label "GPIO0"
-		(at 265.43 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "24a7da66-a5be-42eb-b9c8-c3971b3a7c2b")
-	)
-	(label "GPIO1"
-		(at 265.43 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "26013ff9-c727-4fab-9f4e-23cf2d6a2935")
-	)
-	(label "GPIO2"
-		(at 265.43 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c8dea654-2a30-4092-9b1c-222286cbcaf7")
-	)
-	(label "GPIO3"
-		(at 265.43 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "352585a6-d720-4480-9996-f012305a478d")
-	)
-	(label "GPIO4"
-		(at 265.43 73.66 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c061ff88-f451-40ce-b4bf-83de76113a0e")
-	)
-	(label "GPIO5"
-		(at 265.43 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6b4433af-07bf-45c2-bac8-04df1b077b5b")
-	)
-	(label "GPIO6"
-		(at 265.43 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7353a8dc-8328-4f47-bfb4-34fea562918d")
-	)
-	(label "GPIO7"
-		(at 265.43 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d6ccd85d-9f34-4bd0-a3e4-7e7f4327203e")
-	)
-	(label "GPIO8"
-		(at 265.43 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2cb151e6-98a2-47a8-a5d8-01cfa5d2817d")
-	)
-	(label "GPIO9"
-		(at 265.43 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a25c1f0d-dbc2-47e5-bfd7-a91ce2dbf849")
-	)
-	(label "GPIO10"
-		(at 265.43 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b15753f2-0cbe-4b26-b3e9-865098663462")
-	)
-	(label "GPIO11"
-		(at 265.43 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2f75dddb-9f05-4c17-aa21-b38c3436810d")
-	)
-	(label "GPIO12"
-		(at 265.43 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c3c23351-35c6-47fa-be6f-416c0b746e3b")
-	)
-	(label "GPIO13"
-		(at 265.43 96.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9ef5c5e2-c252-49af-b80a-a87a54f212f7")
-	)
-	(label "GPIO14"
-		(at 265.43 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7734a639-d957-4411-a1b7-a9040e823690")
-	)
-	(label "GPIO15"
-		(at 265.43 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ec99f1f9-2b21-487a-b887-675d8a584595")
-	)
-	(label "GPIO16"
-		(at 265.43 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ce9839c3-baf1-4836-9a69-ce90c50e4e99")
-	)
-	(label "GPIO17"
-		(at 265.43 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "eddbb5c4-cbf5-4274-a2b3-6498243cd6b3")
-	)
-	(label "GPIO18"
-		(at 265.43 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d3a2a5e5-2acc-4b6a-a259-43173052032a")
-	)
-	(label "GPIO19"
-		(at 265.43 111.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ec535a5d-57db-482d-8f66-d58c681f4fa2")
-	)
-	(label "GPIO20"
-		(at 265.43 114.3 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d6753bc2-327f-4e2f-8718-f6caee564b05")
-	)
-	(label "GPIO21"
-		(at 265.43 116.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "36b38837-1040-4081-b94e-e53e6b330ead")
-	)
-	(label "GPIO22"
-		(at 265.43 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "18a19fdc-3fbc-4424-84a2-59b124948a61")
-	)
-	(label "GPIO23"
-		(at 265.43 121.92 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "499dcebc-9033-4317-a257-109ecdb5f7ab")
-	)
-	(label "GPIO24"
-		(at 265.43 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "01fac37d-0415-4bfb-93c9-f3de97e25311")
-	)
-	(label "GPIO25"
-		(at 265.43 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "59f51e87-e152-4794-b474-d76e0263bf58")
-	)
-	(label "GPIO26_ADC0"
-		(at 265.43 132.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2a0e6e4a-632c-4e19-84a6-51aecd2e9495")
-	)
-	(label "GPIO27_ADC1"
-		(at 265.43 134.62 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a65623d0-5d56-4d26-8856-4b0ba494ef5f")
-	)
-	(label "GPIO28_ADC2"
-		(at 265.43 137.16 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6b67adab-db47-4f0c-b92d-a0a9f072a0df")
-	)
-	(label "SWCLK"
-		(at 191.77 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cb0062fe-8fe7-497d-b9b5-1def0e4dfe7c")
-	)
-	(label "SWDIO"
-		(at 191.77 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3cb45262-f3e3-42cd-8cd4-6da82b0d9a84")
-	)
-	(label "USB_D+"
-		(at 36.83 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "eaaf07b2-ec43-4f35-871b-986dddee61c8")
-	)
-	(label "USB_D-"
-		(at 36.83 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5ded9a4b-3bf9-4809-b3bb-8bd6bb158f09")
-	)
-	(label "USB_MCU_D+"
-		(at 54.61 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a5988f93-bb8b-49fa-aaea-d3dfd343551d")
-	)
-	(label "USB_MCU_D-"
-		(at 54.61 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8b96e37c-ec5d-4049-8cf1-73490c200086")
-	)
-	(label "USB_MCU_D-"
-		(at 161.29 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7854a8ef-df77-4487-9e67-ee2e00d175a0")
-	)
-	(wire
-		(pts
-			(xy 161.29 86.36) (xy 168.91 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70e9cd9e-b1a1-471d-9727-ffe792231e55")
-	)
-	(label "USB_MCU_D+"
-		(at 161.29 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "15873530-850b-4bef-ac76-7d2068c9e83d")
-	)
-	(wire
-		(pts
-			(xy 161.29 88.9) (xy 168.91 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c60ee6c4-080b-4259-94f0-d44271d430d7")
-	)
-	(label "RUN"
-		(at 194.31 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5a4d3658-823a-4ff6-982b-91fe2333fa24")
-	)
-	(label "GPIO25"
-		(at 39.37 96.52 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8272e1ad-0475-4938-bd9a-ffc3546d92fd")
-	)
-	(label "GPIO24"
-		(at 82.55 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "35e15b1b-5756-436c-9574-6a81123b2e0e")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 226.06 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5e98b360-0469-43ce-b77b-3bbeb5aac0ec")
-		(property "Reference" "#PWR39"
-			(at 226.06 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 226.06 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 226.06 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 226.06 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eef90cda-47b2-47ad-809e-4657e6483a56")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "#PWR39")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 226.06 147.32) (xy 226.06 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c074be72-3556-419f-9059-ecd4ec72b187")
-	)
-	(wire
-		(pts
-			(xy 58.42 69.85) (xy 80.01 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85f093bb-60a0-45c3-9502-c11537de86c5")
-	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 80.01 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2e2c00ed-0101-4f23-938e-86e4c13ef712")
-		(property "Reference" "#PWR11"
-			(at 80.01 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 80.01 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 80.01 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 80.01 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1a801dfa-4ab7-41de-92e0-719edc8df614")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "#PWR11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 200.66 127) (xy 196.85 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a642b2a-29ee-4e32-b5e9-ae1bdf3e6482")
-	)
-	(wire
-		(pts
-			(xy 189.23 127) (xy 184.15 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29b8af7b-09e2-4b37-8d4a-1b9b0fcbf64c")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 193.04 127 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "df5dd565-ec51-408b-9705-dd6fb1cc482f")
-		(property "Reference" "R14"
-			(at 193.04 120.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 193.04 123.19 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 193.04 128.778 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 193.04 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2bb74938-5ecf-435f-a35e-4779ba9508b7")
-		)
-		(pin "2"
-			(uuid "29263914-17ba-49ba-ae0c-0a41a24c9dc6")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 116.84 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7ef8cab4-1fba-4680-8f6c-74efd996738a")
-		(property "Reference" "C3"
-			(at 120.65 176.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 120.65 179.0699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 117.8052 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 116.84 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3f72695c-9cca-4756-a38b-2dbf49df6fe2")
-		)
-		(pin "2"
-			(uuid "77d278f6-2062-43a5-8fb9-864b37c51ea6")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 116.84 171.45) (xy 116.84 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "852b1cd8-2cb4-4618-af29-85c2b01c78c0")
-	)
-	(wire
-		(pts
-			(xy 116.84 181.61) (xy 116.84 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f63bd1d4-0601-4f88-89a3-3c1f3e22f140")
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 127 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9bb07d51-bf39-416e-8299-3a7e601fa31d")
-		(property "Reference" "C5"
-			(at 130.81 176.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 130.81 179.0699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 127.9652 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 127 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "64800635-7bf7-4852-be3b-674c5a44ddb8")
-		)
-		(pin "2"
-			(uuid "178db75d-fd73-46b0-a8ca-ab8d9b1e4ddf")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 127 171.45) (xy 127 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03451775-5907-4185-815f-39489f31d9af")
-	)
-	(wire
-		(pts
-			(xy 127 181.61) (xy 127 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f2f1c2d-ca74-45e3-8dd8-70cd0057c03a")
-	)
-	(wire
-		(pts
-			(xy 116.84 171.45) (xy 127 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb774a3d-214a-4b05-9274-d9cee09f41e7")
-	)
-	(wire
-		(pts
-			(xy 116.84 184.15) (xy 127 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c811c8a-5718-409c-80e1-8c908d398292")
-	)
-	(junction
-		(at 127 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4c65812e-56a3-4909-b6dd-5054fcfa9bb2")
-	)
-	(junction
-		(at 127 184.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eea5dcb2-aa6f-467e-a285-180e59375144")
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 137.16 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2fffea1c-6e52-4a1d-985b-27e2c0acfd7a")
-		(property "Reference" "C8"
-			(at 140.97 176.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 140.97 179.0699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 138.1252 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 137.16 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ba16425-d45f-4de9-983a-12c4e16a4e5d")
-		)
-		(pin "2"
-			(uuid "bf3d4f1e-8b05-43f6-97c7-1eeff129cf5e")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 137.16 171.45) (xy 137.16 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1904eb3-f39c-4807-b06b-8079a9bdeb5d")
-	)
-	(wire
-		(pts
-			(xy 137.16 181.61) (xy 137.16 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b917efa-76d9-4d71-b7c0-2423b941a236")
-	)
-	(wire
-		(pts
-			(xy 127 171.45) (xy 137.16 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6727bb7-6aef-4877-a9ff-3d6fb42a68b2")
-	)
-	(wire
-		(pts
-			(xy 127 184.15) (xy 137.16 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad121c46-4ecb-48c2-80e9-66591121681a")
-	)
-	(junction
-		(at 137.16 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aae2cad3-c4b8-4bc0-8d5b-80397e4164a1")
-	)
-	(junction
-		(at 137.16 184.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9dc5b2f0-3c40-43de-a470-ecbb622c97fe")
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 147.32 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7b2f3cec-86de-473e-918a-613146140689")
-		(property "Reference" "C9"
-			(at 151.13 176.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 151.13 179.0699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 148.2852 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 147.32 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d9424e5f-d708-4d31-9dde-22953353d984")
-		)
-		(pin "2"
-			(uuid "8174f72c-db9a-4136-9607-12987cdaf3aa")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 147.32 171.45) (xy 147.32 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed6d3a40-0b29-4c37-8e9c-01610f9010f2")
-	)
-	(wire
-		(pts
-			(xy 147.32 181.61) (xy 147.32 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76843330-88f7-414d-9561-0b703685d50c")
-	)
-	(wire
-		(pts
-			(xy 137.16 171.45) (xy 147.32 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6f27ca7-68eb-41ea-a85f-03497e2b2da7")
-	)
-	(wire
-		(pts
-			(xy 137.16 184.15) (xy 147.32 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0494f56-2163-4b58-8067-428257686aac")
-	)
-	(junction
-		(at 147.32 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6e886bdb-7e4f-4ac7-8cf1-208b32194c94")
-	)
-	(junction
-		(at 147.32 184.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ae8e315c-d826-4098-a958-caa76f0eb01b")
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 157.48 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8d2cf93a-fd34-43a4-a168-3a0d152ad7ad")
-		(property "Reference" "C11"
-			(at 161.29 176.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 161.29 179.0699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 158.4452 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 157.48 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "810563be-07ae-47c3-a2b2-49f55950ef02")
-		)
-		(pin "2"
-			(uuid "0d9afe31-9b53-4be2-99d6-3cd298379297")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 157.48 171.45) (xy 157.48 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33c6a9b3-0340-45f8-bd29-db7a5ed6cd03")
-	)
-	(wire
-		(pts
-			(xy 157.48 181.61) (xy 157.48 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f04298a1-9e0a-4290-b966-160085f448ed")
-	)
-	(wire
-		(pts
-			(xy 147.32 171.45) (xy 157.48 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d5fb067-d000-41be-8ef7-e8fb103f3cac")
-	)
-	(wire
-		(pts
-			(xy 147.32 184.15) (xy 157.48 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66cd78d9-dd1d-4120-96bd-5c5700358784")
-	)
-	(wire
-		(pts
-			(xy 116.84 168.91) (xy 116.84 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2757a82b-64e6-478b-ad74-12b900a555f1")
-	)
-	(wire
-		(pts
-			(xy 116.84 184.15) (xy 116.84 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73e3154b-319c-40a2-a884-836a57e2d95d")
-	)
-	(junction
-		(at 116.84 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c95ef09d-82df-4f5c-911f-d18bdf2906d4")
-	)
-	(junction
-		(at 116.84 184.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "21ae0b30-7eea-4a73-94ec-9be23b3433f7")
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 116.84 168.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "449352a1-a056-4660-a6cf-97d80b895842")
-		(property "Reference" "#PWR18"
-			(at 116.84 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 116.332 164.846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 116.84 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 116.84 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a8e011f-8dc3-461a-b357-a5e8c2660abe")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "#PWR18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 116.84 186.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bf4a5c1f-6bf1-408a-8369-84ccb5815645")
-		(property "Reference" "#PWR19"
-			(at 116.84 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 116.84 191.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 116.84 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 116.84 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7f181ed6-c333-4fe6-9ef5-3585102a0171")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "#PWR19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 168.91 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3f3d1d5f-bfeb-4520-b270-5fee68e927af")
-		(property "Reference" "C12"
-			(at 172.72 176.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 172.72 179.0699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 169.8752 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 168.91 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f2621ebc-c454-4694-9caa-0c81504c5ccf")
-		)
-		(pin "2"
-			(uuid "92b8a95e-c043-49f5-b967-e2e85d463910")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "C12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 168.91 173.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a5dce119-8d44-4f40-b29a-8939a58cbe18")
-		(property "Reference" "#PWR28"
-			(at 168.91 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+1.1V"
-			(at 168.91 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 168.91 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 168.91 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b1041473-adc0-49cf-8be8-49ad631d9b1d")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "#PWR28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 168.91 181.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b7af2961-5bad-46ff-a4a9-4394c7ad966e")
-		(property "Reference" "#PWR29"
-			(at 168.91 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 168.91 186.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 168.91 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 168.91 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "89dbc196-8721-4745-8633-94761c5e5372")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "#PWR29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 40.64 162.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9d8ce129-c6b8-4f27-b879-4adec5a91968")
-		(property "Reference" "J4"
-			(at 40.64 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SWD"
-			(at 40.64 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Pico_Castellated:Pico_Castellated_SWD_1x03_P2.54mm"
-			(at 40.64 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 40.64 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4e09d46c-f18c-4423-b221-7d63ee2fd1c1")
-		)
-		(pin "2"
-			(uuid "6598fd07-09de-4828-9150-c727f7bc0b62")
-		)
-		(pin "3"
-			(uuid "b0145711-a07a-4773-a4ab-b334742c4fbc")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 22.86 160.02) (xy 35.56 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26209d32-4cfe-4451-8afa-ed4be32ebfb1")
-	)
-	(label "SWCLK"
-		(at 22.86 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e3911940-fc32-4bbf-a81e-9c635ecd33a7")
-	)
-	(wire
-		(pts
-			(xy 22.86 165.1) (xy 35.56 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed65c63f-ec76-4c92-844e-49b2ea27ab2f")
-	)
-	(label "SWDIO"
-		(at 22.86 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "213d0062-61d8-4a75-918c-7b1c38ec1fe8")
-	)
-	(wire
-		(pts
-			(xy 17.78 162.56) (xy 35.56 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8dffe034-b15a-46f1-9930-253dd55f24b3")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 17.78 162.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0177f18a-504a-4dac-b245-b5bae05ffa08")
-		(property "Reference" "#PWR01"
-			(at 17.78 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 17.78 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 17.78 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 17.78 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 17.78 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "149db175-5e87-4243-8fcc-c32bdc3006e9")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 29.21 185.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1bd91e54-66af-4403-8c1d-38b0f29eeffb")
-		(property "Reference" "#PWR05"
-			(at 29.21 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VSYS"
-			(at 29.21 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 29.21 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 29.21 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 29.21 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2b4f4f3b-0911-4017-9fe2-92949e387b45")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 29.21 185.42 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ba460ed8-73b0-4700-9ce2-88ba46e8cb28")
-		(property "Reference" "#FLG01"
-			(at 29.21 187.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 29.21 189.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 29.21 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 29.21 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 29.21 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "94350488-4317-4efa-ad29-97961489f125")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 40.64 185.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2ddcd580-2f81-4bb8-ac8f-eb8ffb0b8585")
-		(property "Reference" "#PWR07"
-			(at 40.64 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 40.132 181.356 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 40.64 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 40.64 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a1c68c1e-e515-4398-8343-6f89361af0a2")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 40.64 185.42 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "495fd52f-1843-48ea-9caf-8c2310def31c")
-		(property "Reference" "#FLG02"
-			(at 40.64 187.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 40.64 189.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 40.64 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 40.64 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "76342473-ad12-40a1-b41b-bc58d2b592f6")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 195.58 36.83) (xy 203.2 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c90476d-93bd-4000-a3ed-2224df86b366")
-	)
-	(wire
-		(pts
-			(xy 203.2 36.83) (xy 215.9 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42f3f590-2a4b-4cd8-a425-852f37214d31")
-	)
-	(junction
-		(at 203.2 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d0088232-a2b4-4b17-8435-57fb9d9800ad")
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 203.2 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "38ca5f76-d653-4237-b83d-e016d1d3e1d3")
-		(property "Reference" "#FLG03"
-			(at 203.2 34.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 203.2 32.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 203.2 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d709967f-3925-49ad-976a-299589254a15")
-		)
-		(instances
-			(project "Raspderry Pi Pico PCB Desing"
-				(path "/2f2ceaab-6967-4313-87eb-09d9a3425f26"
-					(reference "#FLG03")
 					(unit 1)
 				)
 			)
