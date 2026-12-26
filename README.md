@@ -2,7 +2,8 @@
 
 ## Schematic board
 
-<img width="1021" height="684" alt="image" src="https://github.com/user-attachments/assets/804ffc51-d91c-416c-bae3-7ab6313cad28" />
+<img width="1045" height="701" alt="image" src="https://github.com/user-attachments/assets/e9a2f5a0-26c6-4c39-b2f4-fba61a17861a" />
+
 
 ## PCB
 
